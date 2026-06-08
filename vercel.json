@@ -1,0 +1,8 @@
+{
+  "name": "mattrottle",
+  "framework": "vite",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "devCommand": "vite",
+  "installCommand": "npm install"
+}
